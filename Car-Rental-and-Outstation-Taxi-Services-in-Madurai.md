@@ -1,6 +1,6 @@
 
 <article>
-<img width="1734" height="907" alt="best car rental in madurai" src="https://github.com/user-attachments/assets/c25563e1-dd85-49d6-a050-e03867fc5409" />
+<img width="1734" height="907" alt="car rental in madurai" src="https://github.com/user-attachments/assets/c5915af6-65ec-4243-b04e-00913a9ac187" />
 
   <p>
     Madurai is one of South India’s oldest living cities. It is home to the magnificent Meenakshi Amman Temple, the Thirumalai Nayakkar Mahal, and bustling flower markets that stay lively until late at night. It is also the gateway to Rameshwaram, Kodaikanal, Munnar, and Thekkady. To get the most out of the city and the places around it, you need reliable transport. That is where a good <strong>car rental in Madurai</strong> makes all the difference.
