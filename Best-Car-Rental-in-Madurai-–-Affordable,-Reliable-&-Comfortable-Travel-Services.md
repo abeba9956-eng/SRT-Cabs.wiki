@@ -1,3 +1,5 @@
+
+<img width="1731" height="909" alt="best car rental in madurai" src="https://github.com/user-attachments/assets/ad093e7d-ac7c-4ce4-895a-863379f62799" />
 # <p><span style="font-weight: 400;">Madurai is one of South India's oldest living cities. Its skyline is shaped by the towering gopurams of the Meenakshi Amman Temple, and it sits at the gateway to Rameswaram, Kodaikanal, Munnar and Kanyakumari. Whether you are a pilgrim, a holidaymaker or a business traveller, a good car rental makes the trip easier. Public transport can be crowded, and autos are hard to rely on for long distances. A private car with a professional driver gives you freedom, privacy and comfort.</span></p>
 <p><span style="font-weight: 400;">This guide covers what to look for in a car rental in Madurai and why </span><strong>SRT Cabs Madurai</strong><span style="font-weight: 400;"> is a name many travellers trust.</span></p>
 <h2><strong>Why Choose a Car Rental in Madurai?</strong></h2>
